@@ -1,0 +1,53 @@
+@media (max-width: 1800px) {
+    .testimonial .slider .content .client {
+        width: 350px;
+    }
+}
+@media (max-width: 1700px) {
+    .pricing .price_list{
+        width: 95%;
+        .wrapper{
+            width: 425px;
+        }
+    } 
+}
+@media (max-width: 1600px) {
+    .hero_section .image_coantainer{
+        width: 675px;
+    }
+    .your_data{
+        .heading .text_block{
+            width: 700px;
+        }
+        .svg_img svg{
+            width: 680px;
+        }
+    } 
+}
+@media (max-width: 1500px) {
+    .customise_it_to_your_needs1 .heading .text_block {
+        width: 600px;
+    }
+    .customise_it_to_your_needs2 .heading .text_block {
+        width: 640px;
+    }
+    .work_management .content {
+        .headline .text_block {
+            width: 650px;
+        }
+        .image_coantainer {
+            width: 700px;
+        }
+        .svg_img svg{
+            width: 580px;
+        }
+    } 
+    .apps .heading .text_block {
+        width: 700px;
+    }
+}
+@media (max-width: 1440px) {
+    header{
+        justify-content: space-around;
+    }
+}

@@ -84,6 +84,7 @@ header{
 }
 article{
     padding: 140px 0;
+    box-sizing: border-box;
 }
 .hero_section{
     background-color: #043873;
@@ -146,9 +147,9 @@ article{
     color: #212529;
     .content{
         margin-top: 100px;
-        width: 1480px;
+        width: 100%;
         display: flex;
-        justify-content: space-between;
+        justify-content: space-around;
         .background_svg1{
             z-index: -1;
             top: 265px;
@@ -271,11 +272,10 @@ article{
         border-bottom: 60px;
         justify-items: center;
         align-content: center;
-        width: 1480px;
         .background_svg{
             z-index: -1;
             top: 60px;
-            left: 732px;
+            right: 175px;
         }
         h3{
             font-size: 72px;
@@ -290,13 +290,13 @@ article{
         }
     }
     .price_list{
+        width: 90%;
         margin-top: 60px;
         display: flex;
-        justify-content: center;
+        justify-content: space-between;
         .wrapper{
             width: 475px;
             height: 650px;
-            margin: 0 30px;
             border: 1px solid #FFE492;
             position: relative;
             .price_board{
@@ -392,7 +392,6 @@ article{
         left: 0px;
     }
     .heading{
-        width: 1480px;
         justify-items: center;
         .text_block{
             width: 1065px;
@@ -519,10 +518,11 @@ article{
         margin-top: 60px;
         color: #ffffff;
         justify-items: center;
+        width: 80%;
         .content{
-            width: 1480px;
             display: flex;
             justify-content: space-between;
+            width: 100%;
             .client{
                 background-color: #4F9CF9;
                 width: 470px;
